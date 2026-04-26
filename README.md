@@ -1,16 +1,45 @@
-# laza_shop_app
+# Laza — Flutter E-Commerce App
 
-A new Flutter project.
+A Flutter e-commerce app for browsing products, managing a cart, and switching between English and Arabic with light/dark theme support.
+
+---
+
+## Features
+
+- Sign up form with inline validation and animated transition to home
+- Product listing fetched from FakeStore API with local caching
+- Auto-scrolling banner, responsive grid, and product detail screen
+- Shopping cart with live total, remove items, and clear cart
+- Light / dark theme toggle
+- English / Arabic language toggle
+
+---
+
+## Tech Stack
+
+- **State management** — `flutter_bloc` (Cubit)
+- **HTTP** — `dio`
+- **Cache** — `shared_preferences`
+- **Images** — `cached_network_image`
+- **Localization** — `flutter_localizations` + ARB files
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+# Install dependencies
+flutter pub get
 
-A few resources to get you started if this is your first Flutter project:
+# Generate localization files
+flutter gen-l10n
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+# Run the app
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Localization
+
+All strings are in `lib/l10n/app_en.arb` and `lib/l10n/app_ar.arb`. To add a new string, add the key to both files then run `flutter gen-l10n`.
