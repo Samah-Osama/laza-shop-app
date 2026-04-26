@@ -39,6 +39,12 @@ flutter run
 ```
 
 ---
+<img width="500" height="410" alt="6" src="https://github.com/user-attachments/assets/76cb1c74-107c-4e40-9337-37e657d4c07e" />
+<img width="503" height="415" alt="5" src="https://github.com/user-attachments/assets/cf1f276d-eb19-414d-bcfb-6cee9e4cf0f2" />
+<img width="498" height="415" alt="4" src="https://github.com/user-attachments/assets/8c215d71-8354-4137-b256-3c4f463bde32" />
+<img width="500" height="412" alt="3" src="https://github.com/user-attachments/assets/5459aab0-fce9-45cb-b49b-a59038da4e92" />
+<img width="497" height="360" alt="2" src="https://github.com/user-attachments/assets/d707afad-79aa-4b24-a02c-3c28fabf3c96" />
+<img width="501" height="412" alt="1" src="https://github.com/user-attachments/assets/a1abe4b5-787e-4d67-abfd-5876e9f4a4af" />
 
 ## Localization
 
