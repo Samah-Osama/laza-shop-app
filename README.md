@@ -45,6 +45,7 @@ flutter run
 <img width="500" height="412" alt="3" src="https://github.com/user-attachments/assets/5459aab0-fce9-45cb-b49b-a59038da4e92" />
 <img width="497" height="360" alt="2" src="https://github.com/user-attachments/assets/d707afad-79aa-4b24-a02c-3c28fabf3c96" />
 <img width="501" height="412" alt="1" src="https://github.com/user-attachments/assets/a1abe4b5-787e-4d67-abfd-5876e9f4a4af" />
+<img width="494" height="556" alt="7" src="https://github.com/user-attachments/assets/c4eec784-eb24-409d-90ed-ea6ed2583cd8" />
 
 ## Localization
 
